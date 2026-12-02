@@ -11,7 +11,9 @@ import { join } from "node:path";
 
 const OUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
-// The line, exactly as chosen — 133 characters, one line.
+// The line, exactly as chosen — 133 characters, one line, inside the
+// competition gate of 1–280 UTF-8 characters (counted in Python and
+// verified byte-for-byte against /output/entry.txt after a local run).
 const LINE =
   "I spun for three minutes, I beeped with pride, and your soup is still cold — at this point I'm a plate warmer with commitment issues.";
 
